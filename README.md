@@ -16,3 +16,7 @@
 - **ATM system** that reads the same client file as the bank (Level 4)
 
 Files with "My Solution" in the name are my own version. Some projects also include the course solution, kept for comparison.
+
+## Level 5: data structures
+
+I also finished Level 5 (January 2024), which is about building data structures from scratch: linked list, dynamic array, stack, queue, and undo/redo. The code I kept is the course version, so it is not published here.
